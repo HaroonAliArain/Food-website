@@ -1,0 +1,900 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+:root {
+    --lead: #212121;
+    --golden-finger: #f2bd12;
+    --eye-ball: #fffdf7;
+    --hint-yellow: #fcf1cc;
+    --white: #fff;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background: var(--eye-ball);
+}
+
+/* Basic styling */
+a {
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--lead);
+    transition: all 0.3s ease-in 0.3s;
+}
+.flex {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.between {
+    justify-content: space-between;
+}
+.gap3 {
+    gap: 2rem;
+}
+
+/* Header Section */
+.navHeader {
+    width: 100%;
+    height: 5rem;
+    background: var(--white);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+.navHeader .logo {
+    width: 130px;
+    margin-left: 5rem;
+    padding: 0.5rem;
+}
+.navHeader .logo h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--golden-finger);
+    transition: all 0.3s ease-in 0.3s;
+}
+.navHeader .logo h1:hover {
+    font-size: 2.1rem;
+    cursor: pointer;
+}
+.navHeader .links {
+    width: 400px;
+}
+.navHeader .links a:hover,
+.navHeader .mobileLinks a:hover {
+    color: #f2bd12;
+    opacity: 0.75;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.navHeader .btns {
+    width: 200px;
+}
+.navHeader a i {
+    position: relative;
+    font-size: 1rem;
+}
+.navHeader .cartIcon .cartValue {
+    position: absolute;
+    transform: translate(-50%, 50%);
+    font-size: 0.75rem;
+    background: var(--golden-finger);
+    color: var(--lead);
+    padding: 0rem 0.3rem;
+    border-radius: 50%;
+}
+.navHeader .signUp,
+.navHeader .mobileBtn,
+.home .textContainer .btnsContainer .order {
+    width: 100px;
+    background: var(--golden-finger);
+    border: none;
+    border-radius: 0.5rem;
+    color: var(--lead);
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+    font-weight: 500;
+    box-shadow: 0 2px 2px var(--lead);
+}
+.navHeader .mobileBtn:hover {
+    background: black;
+    color: var(--white) !important;
+}
+.navHeader .btns .bars {
+    display: none;
+}
+.navHeader .mobileLinks {
+    display: none;
+}
+
+/* Home Section */
+.home {
+    width: 100%;
+    height: 85vh;
+    margin: 5rem 0 6rem 0;
+}
+.home .textContainer {
+    width: 50%;
+    height: 100%;
+}
+.textContainer .textHeading {
+    width: 380px;
+    margin: 7rem 0 2rem 5.5rem;
+}
+.textContainer h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+.textContainer h1 span {
+    color: var(--golden-finger);
+}
+.textContainer .textPara {
+    width: 250px;
+    margin: 0 0 2rem 5.5rem;
+}
+.textContainer .textPara p {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+.textContainer .btnsContainer {
+    width: 370px;
+    margin-left: 5.5rem;
+}
+.home .textContainer .btnsContainer .order {
+    font-size: 0.8rem;
+}
+.textContainer .btnsContainer .tags,
+.footer .foodie .tags {
+    width: 30px;
+    background: #fbedbc;
+    border: none;
+    border-radius: 0.5rem;
+    color: var(--lead);
+    padding: 0.2rem 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: 0 2px 2px var(--lead);
+    transition: all 0.3s ease-in;
+}
+.textContainer .btnsContainer .tags:hover {
+    background: var(--lead);
+    color: var(--white);
+}
+.home .imageContainer {
+    width: 50%;
+    height: 100%;
+}
+.home .imageContainer img {
+    width: 100%;
+    height: 100%;
+    padding: 2rem 4rem 0 0;
+}
+
+/* Services Section */
+.service {
+    width: 100%;
+    height: 50vh;
+    margin-bottom: 7rem;
+}
+.service .content {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+.content p,
+.review .content p {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: var(--golden-finger);
+}
+.content h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+.service .cardContainer {
+    width: 80%;
+    height: 70%;
+    justify-content: space-evenly;
+    margin: auto;
+}
+.cardContainer .cards {
+    width: 280px;
+    text-align: center;
+    border-radius: 1rem;
+    box-shadow: 1px 1px 1px var(--hint-yellow);
+}
+.cardContainer .cards .image {
+    width: 100px;
+    height: 100px;
+    margin: 1rem auto;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease-in 0.3s;
+}
+.cardContainer .cards .image:hover {
+    box-shadow: 0 2px 0 var(--golden-finger);
+}
+.cards .image img {
+    width: 90%;
+    height: 90%;
+    margin: 0.5rem 0.35rem;
+}
+.cards .cardText h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+.cards .cardText p {
+    font-size: 0.7rem;
+    opacity: 0.8;
+    padding-bottom: 0.5rem;
+}
+
+/* Menu Section */
+.menu {
+    width: 100%;
+    height: 120vh;
+    margin-bottom: 2rem;
+}
+.menu .content {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+.menu .menuCards {
+    width: 90%;
+    height: 80%;
+    justify-content: space-evenly;
+    margin: auto;
+}
+.menuCards .cardsContainer {
+    width: 200px;
+    height: 260px;
+    text-align: center;
+    border: 3px solid var(--golden-finger);
+    border-radius: 1rem;
+    box-shadow: 4px 4px 8px var(--hint-yellow);
+}
+.cardsContainer .imageContainer {
+    width: 150px;
+    height: 120px;
+    margin: 0.5rem auto;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease-in 0.3s;
+}
+.cardsContainer .imageContainer:hover {
+    box-shadow: 0 2px 0 var(--golden-finger);
+}
+.cardsContainer .imageContainer img {
+    width: 95%;
+    height: 100%;
+    margin: 0 0.2rem;
+}
+.cardsContainer .cardsText h2 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+.cardsContainer .cardsText p {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--golden-finger);
+    opacity: 0.8;
+    padding-bottom: 0.5rem;
+}
+.menuCards .cardsContainer button,
+.cart .btnsContainer .btn  {
+    width: 100px;
+    background: var(--golden-finger);
+    border: none;
+    border-radius: 0.5rem;
+    color: var(--lead);
+    padding: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+.menuCards .cardsContainer button:hover {
+    box-shadow: 0 2px 2px var(--lead);
+}
+
+/* Cart Section */
+.cart {
+    background: var(--hint-yellow);
+    position: fixed;
+    inset: 5rem -500px 0 auto;
+    width: 25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 0.5rem;
+    z-index: 99;
+    transition: 0.5s ease-in;
+}
+.cart-active {
+    inset: 5rem 0 0 auto;
+}
+.cartList {
+    flex: 1;
+    width: 100%;
+    overflow: auto;
+}
+.cartList::-webkit-scrollbar {
+    width: 0;
+}
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    gap: 1rem;
+    transition: all 0.5s ease-in;
+}
+.item.slide-out {
+    transform: translateX(50%);
+}
+.cartList .item:nth-child(even) {
+    background: var(--eye-ball);
+}
+.item .itemImage img {
+    width: 5rem;
+}
+.itemText {
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.item .quantity {
+    background: var(--lead);
+    color: var(--white);
+    width: 1.7rem;
+    aspect-ratio: 1;
+    border-radius: 100vw;
+    text-align: center;
+    line-height: 1.7rem;
+    margin: 0 0.3rem;
+}
+.totalPrice {
+    width: 100%;
+    background: var(--golden-finger);
+    text-align: center;
+    justify-content: center;
+    padding: 0.5rem 0;
+    
+}
+.cart h2 {
+    font-size: 1.5rem;
+}
+.cart .totalPrice h2,
+.cart .cartList h2 {
+    font-size: 1rem;
+    font-weight: 500;
+}
+.cart .btnsContainer .btn {
+    background: var(--lead);
+    color: var(--white);
+    margin: 0.5rem 0;
+}
+
+/* Review Section */
+.review {
+    width: 100%;
+    height: 85vh;
+    margin-bottom: 5rem;
+}
+.review .imageContainer,
+.application .imageContainer {
+    width: 50%;
+    height: 90%;
+}
+.review .imageContainer img,
+.application .imageContainer img {
+    width: 70%;
+    height: 100%;
+    margin-left: 6rem;
+}
+.reviewContainer {
+    width: 50%;
+    max-width: 100%;
+    flex: 1;
+}
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+.profile {
+    width: 4rem;
+    aspect-ratio: 1;
+    border-radius: 100vw;
+    overflow: hidden;
+}
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.reviewContainer .text h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.reviewContainer .text p {
+    font-size: 0.7rem;
+}
+.reviewContainer .swiper-slide .para {
+    margin: 2rem 0;
+    width: 410px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--lead);
+    opacity: 0.7;
+}
+.reviewContainer .arrow {
+    width: 2.5rem;
+    aspect-ratio: 1;
+    border-radius: 100vw;
+    background: var(--golden-finger);
+    color: var(--lead);
+    text-align: center;
+    line-height: 2.5rem;
+}
+.arrowContainer {
+    width: 90%;
+    justify-content: space-between;
+}
+/* Application Section */
+.application {
+    width: 90%;
+    height: 85vh;
+    background: var(--hint-yellow);
+    border-radius: 2rem;
+    margin: 0 auto 5rem;
+}
+.application .textContainer {
+    width: 50%;
+    height: 70%;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.application .content {
+    width: 420px;
+}
+.application .content h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+.application .para {
+    width: 300px;
+    font-size: 0.9rem;
+    opacity: 0.6;
+}
+.application .textContainer .get-the-app button {
+    width: 110px;
+    background: var(--golden-finger);
+    border: none;
+    border-radius: 0.5rem;
+    color: var(--white);
+    padding: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 1px 1px 2px var(--lead);
+}
+
+/* Subscribe Section */
+.subscribe {
+    width: 100%;
+    height: 55vh;
+    margin-bottom: 5rem;
+    flex-direction: column;
+}
+.subscribe .textContainer {
+    width: 50%;
+    margin: auto;
+    text-align: center;
+}
+.subscribe .textContainer .para {
+    width: 75%;
+    margin: 2rem auto 4rem;
+    font-size: 0.85rem;
+    opacity: 0.6;
+}
+.subscribe .textContainer .inputBox {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+.subscribe .textContainer .inputBox input {
+    width: 500px;
+    padding: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 0.5rem;
+    background: var(--eye-ball);
+    box-shadow: 1px 1px 2px var(--lead);
+    font-size: 0.75rem;
+    color: #333;
+}
+.subscribe .textContainer .inputBox button {
+    width: 110px;
+    background: var(--golden-finger);
+    border: none;
+    border-radius: 0.75rem;
+    color: var(--white);
+    padding: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transform: translate(182px, -45px);
+    box-shadow: 1px 1px 2px var(--lead);
+    cursor: pointer;
+}
+
+/* Footer Section */
+.footer {
+    width: 100%;
+    height: 50vh;
+    background: var(--hint-yellow);
+    padding-bottom: 2rem;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+.foodie {
+    width: 25%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.ourMenu,
+.company,
+.section {
+    width: 12%;
+    margin-top: 2.3rem;
+}
+.foodie h1 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: var(--golden-finger);
+}
+.foodie p,
+.ourMenu p,
+.company p,
+.section p {
+    font-size: 0.85rem;
+    opacity: 0.6;
+    padding-bottom: 1rem;
+}
+.ourMenu p:hover,
+.company p:hover,
+.section p:hover {
+    color: var(--golden-finger);
+    opacity: 1;
+}
+.footer .foodie .tags {
+    background: var(--lead);
+    color: var(--eye-ball);
+    border-radius: 50%;
+}
+.ourMenu h1,
+.company h1,
+.section h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Animation */
+@keyframes fadeSlideRight {
+    0% {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.textContainer h1,
+.textContainer .textPara p,
+.textContainer .btnsContainer {
+    animation: fadeSlideRight 1s ease-in forwards;
+}
+.application .content p,
+.application .para,
+.application .textContainer .get-the-app button {
+    animation: fadeSlideRight 1s ease-in forwards;    
+}
+.subscribe .textContainer .content p,
+.subscribe .textContainer .para {
+    animation: fadeSlideRight 1s ease-in forwards; 
+}
+
+
+/* Media Queries */
+@media (min-width: 1000px) and (max-width: 1100px) {
+    .service {
+        height: 85vh;
+    }
+    .menu {
+        height: 115vh;
+    }
+}
+
+@media (min-width: 755px) and (max-width:1000px) {
+    .service {
+        height: 85vh;
+    }
+    .menu {
+        height: 165vh;
+    }
+}
+
+@media (max-width: 1050px) {
+    .subscribe .textContainer {
+        width: 80%;
+        text-align: center;
+    }
+    .subscribe .textContainer p,
+    .subscribe .textContainer h1,
+    .subscribe .textContainer .para {
+        width: 60%;
+        margin: auto;
+    }
+    .subscribe .textContainer h1 {
+        font-size: 1.5rem;
+    }
+    .subscribe .textContainer .para {
+        font-size: 0.75rem;
+        line-height: 1.3rem;
+        margin: 2.5rem auto;
+    }
+    .subscribe .textContainer .inputBox {
+        flex-direction: column;
+        align-items: center;
+    }
+    .subscribe .textContainer .inputBox input {
+        width: 450px;
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+    .subscribe .textContainer .inputBox button {
+        transform: none;
+        width: auto;
+        padding: 0.5rem 1rem;
+    }
+}
+
+@media (max-width: 930px) {
+    .review {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+    .review .imageContainer {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: auto;
+        margin: 2rem 0;
+    }
+    .review .imageContainer img {
+        width: 50%;
+        margin-left: 0;
+        height: auto;
+    }
+    .reviewContainer {
+        width: 60%;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        margin: auto;
+    }
+    .profileText {
+        width: 70%;
+        text-align: left;
+        margin: auto;
+    }
+    .reviewContainer .swiper-slide .para {
+        width: 80%;
+        margin: 1rem auto;
+    }
+    .arrowContainer {
+        width: 80%;
+        justify-content: space-between;
+        gap: 2rem;
+        margin-top: 2rem;
+        margin: auto;
+    }
+
+    .application {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+    .application .imageContainer {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 70%;
+        border: none;
+        margin: 2rem 0;
+    }
+    .application .imageContainer img {
+        width: 50%;
+        margin-left: 0;
+        height: auto;
+    }
+    .application .textContainer {
+        width: 70%;
+        align-items: center;
+    }
+    .application .content {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .application .content h1 {
+        font-size: 2rem;
+    }
+    .application .textContainer .get-the-app button {
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 840px) {
+    .navHeader .logo {
+        margin-left: 3rem;
+    }
+    .navHeader .btns {
+        width: 80px;
+    }
+    .navHeader .links,
+    .navHeader .signUp {
+        display: none;
+    }
+    .navHeader .btns .bars {
+        display: block;
+    }
+    .navHeader .mobileLinks {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        position: absolute;
+        top: 120%;
+        left: -100%;
+        transform: translateX(-50%);
+        width: 20rem;
+        padding: 2rem;
+        background: var(--white);
+        border: 5px solid var(--golden-finger);
+        border-radius: 2rem;
+        transition: all 1s ease-in;
+    }
+    .navHeader .mobileLinks.mobile-menu-active {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .textContainer .textHeading,
+    .textContainer .textPara,
+    .textContainer .btnsContainer {
+        margin-left: 3rem;
+    }
+    .textContainer h1 {
+        width: 250px;
+        font-size: 2rem;
+    }
+    .textContainer .btnsContainer {
+        width: 250px;
+    }
+    .service {
+        height: 85vh;
+    }
+}
+
+@media (max-width: 755px) {
+    .home .imageContainer img {
+        margin-left: 4rem;
+    }
+    .service {
+        height: 125vh;
+    }
+    .menu {
+        height: 210vh;
+    }
+    .subscribe .textContainer .inputBox input {
+        width: 300px;
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 650px) {
+    .foodie p,
+    .ourMenu p,
+    .company p,
+    .section p {
+        font-size: 0.75rem;
+        opacity: 0.6;
+        padding-bottom: 1rem;
+    }
+    .foodie h1 {
+        font-size: 1.5rem;
+    }
+    .ourMenu h1,
+    .company h1,
+    .section h1 {
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+    .footer .foodie .socialMedia {
+        display: flex;
+        gap: 0.5rem;
+    }
+    .footer .foodie .tags {
+        border-radius: 50%;
+    }
+}
+
+@media (max-width: 540px) {
+    .navHeader .logo {
+        margin-left: 2.5rem;
+    }
+    .textContainer h1 {
+        font-size: 1.7rem;
+    }
+    .textContainer .textPara {
+        width: 200px;
+    }
+    .textContainer .btnsContainer {
+        width: 150px;
+    }
+}
+
+@media (max-width: 500px) {
+    .navHeader .btns {
+        width: 80px;
+    }
+    .navHeader .btns .signUp {
+        display: none;
+    }
+    .home .imageContainer img {
+        margin-left: 4rem;
+        width: 120%;
+    }
+    .menu {
+        height: 410vh;
+    }
+}
+
+@media (max-width: 450px) {
+    .home .imageContainer img {
+        display: none;
+    }
+    .textContainer .textHeading {
+        width: 350px;
+    }
+    .textContainer h1 {
+        font-size: 2.1rem;
+    }
+    .textContainer .textPara {
+        width: 250px;
+    }
+    .textContainer .btnsContainer {
+        width: 300px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .home {
+        height: 70vh;
+    }
+}

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Delivery Website</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Box icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!-- Header Section -->
+    <div class="navHeader flex between">
+        <div class="logo">
+            <h1>Foodie.</h1>
+        </div>
+
+        <!-- Desktop Menu -->
+        <div class="links flex gap3">
+            <a href="#home">Home</a>
+            <a href="#service">Services</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contacts</a>
+        </div>
+
+        <div class="btns flex gap3">
+            <a href="#" class="cartIcon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cartValue">0</span>
+            </a>
+            <a href="#" class="signUp">
+                Sign in <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+            <a href="#" class="bars">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobileLinks">
+            <a href="#home">Home</a>
+            <a href="#service">Services</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contacts</a>
+            <a href="#" class="mobileBtn">
+                Sign in <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Home Section -->
+    <div class="home flex" id="home">
+        <div class="textContainer">
+            <div class="textHeading">
+                <h1>Enjoy Your Delicious <span>Food</span></h1>
+            </div>
+
+            <div class="textPara">
+                <p>We will fill your tummy with delicious food with fast delivery.</p>
+            </div>
+
+            <div class="btnsContainer flex gap3">
+                <a href="#" class="order">Order Now</a>
+
+                <div class="socialMedia flex gap3">
+                    <a href="#" class="tags">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="#" class="tags">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="tags">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="tags">
+                        <i class="fa-brands fa-google-plus-g"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="imageContainer">
+            <img src="images/delivery-boy.png" alt="delivery boy picture">
+        </div>
+    </div>
+
+    <!-- Service Section -->
+    <div class="service" id="service">
+        <div class="content">
+            <p>Our Service</p>
+            <h1>How Does It Works?</h1>
+        </div>
+
+        <div class="cardContainer flex gap3">
+            <div class="cards">
+                <div class="image">
+                    <img src="images/easy-to-order.png" alt="">
+                </div>
+                <div class="cardText">
+                    <h2>Easy to Order</h2>
+                    <p>You only need a few step in ordering food.</p>
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="image">
+                    <img src="images/fast-delivery.png" alt="">
+                </div>
+                <div class="cardText">
+                    <h2>Fast Delivery</h2>
+                    <p>Delivery that is always ontime even faster.</p>
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="image">
+                    <img src="images/best-quality.png" alt="">
+                </div>
+                <div class="cardText">
+                    <h2>Best Quality</h2>
+                    <p>Not only fast for us in quality is also number 1.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Section -->
+    <div class="menu" id="menu">
+        <div class="content">
+            <p>Our Menu</p>
+            <h1>The Most Popular</h1>
+        </div>
+
+        <div class="menuCards flex gap3">
+            <!-- <div class="cardsContainer">
+                <div class="imageContainer">
+                    <img src="images/burger.png" alt="">
+                </div>
+
+                <div class="cardsText">
+                    <h2>Double Beef Burger</h2>
+                    <p>Rs. 1000</p>
+                </div>
+
+                <div class="add-to-cart">
+                    <button>Add to cart</button>
+                </div>
+            </div> -->
+        </div>
+    
+        <!-- Cart Section -->
+        <div class="cart">
+            <h2>Your Cart</h2>
+
+            <div class="cartList">
+                <!-- <div class="item">
+                    <div class="itemImage">
+                        <img src="images/burger.png">
+                    </div>
+
+                    <div class="itemText">
+                        <h2>Double Beef Burger</h2>
+                        <h2 class="itemTotal">RS. 1000</h2>
+                    </div>
+
+                    <div class="flex"> 
+                        <a href="#" class="quantity">
+                            <i class="fa-solid fa-minus"></i>
+                        </a>
+
+                        <h2 class="quantityValue">1</h2>
+
+                        <a href="#" class="quantity">
+                            <i class="fa-solid fa-plus"></i>
+                        </a>
+                    </div>
+                </div> -->
+            </div>
+
+            <div class="totalPrice flex">
+                <h2>Total:</h2>
+                <h2 class="totalAmount">Rs. 0</h2>
+            </div>
+
+            <div class="btnsContainer flex gap3">
+                <button class="btn closeBtn">Close</button>
+                <button class="btn">Check Out</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Review Section -->
+    <div class="review flex" id="about">
+        <div class="imageContainer">
+            <img src="images/delivery-boy-with-phone.png">
+        </div>
+
+        <div class="reviewContainer flex gap3">
+            <div class="content">
+                <p>Our Reviews</p>
+                <h1>What They Say?</h1>
+            </div>
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="profileText flex gap3">
+                            <div class="profile">
+                                <img src="images/profile1.jpeg">
+                            </div>
+
+                            <div class="text">
+                                <h2>Guy Hawkins</h2>
+                                <p>⭐️⭐️⭐️⭐️</p>
+                            </div>
+                        </div>
+
+                        <p class="para">Foodie is the best. Beside the many delicious meals, the service is also
+                            very good, especially very fast delivery. I highly recommend foodie to you.</p>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="profileText flex gap3">
+                            <div class="profile">
+                                <img src="images/profile2.jpeg">
+                            </div>
+
+                            <div class="text">
+                                <h2>Sofia Anderson</h2>
+                                <p>⭐️⭐️⭐️⭐️</p>
+                            </div>
+                        </div>
+
+                        <p class="para">Fresh ingredients, creative menu, and warm services make this spot a hidden
+                            gem. Perfect for casual dinners or special nights out. Truly a foodie`s paradise! </p>
+
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="profileText flex gap3">
+                            <div class="profile">
+                                <img src="images/profile3.jpeg">
+                            </div>
+
+                            <div class="text">
+                                <h2>Olivia Smith</h2>
+                                <p>⭐️⭐️⭐️⭐️</p>
+                            </div>
+                        </div>
+
+                        <p class="para">Delicious dishes, cozy ambiance,and exceptional service. A must-visit for
+                            food lovers seeking bold flavors and unforgettable dining experience. Highly recommend,
+                            every bite delights!</p>
+
+                    </div>
+
+                </div>
+
+                <div class="arrowContainer flex">
+                    <a href="#" class="arrow" id="prev">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                    <a href="#" class="arrow" id="next">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Section -->
+    <div class="application flex">
+        <div class="imageContainer">
+            <img src="images/mobile-app.png">
+        </div>
+
+        <div class="textContainer flex gap3">
+            <div class="content">
+                <p>Our Application</p>
+                <h1>Simple Way To Order Your Food</h1>
+            </div>
+
+            <p class="para">Discover food wherever and whenever and get your food delivery quickly.</p>
+
+            <div class="get-the-app">
+                <button>Get the App</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subscribe Section -->
+    <div class="subscribe flex gap3" id="contact">
+        <div class="textContainer">
+            <div class="content">
+                <p>Our Subscribe</p>
+                <h1>Subscribe to our Newsletter.</h1>
+            </div>
+
+            <p class="para">We recommend you to subscribe our newspaper, drop your email below to get daily update about
+                us.</p>
+
+            <div class="inputBox flex">
+                <input type="email" name="email" id="email" placeholder="Enter your Email Address ...">
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer Section -->
+    <div class="footer flex">
+        <div class="foodie flex">
+            <h1>Foodie</h1>
+            <p>We will full your tummy <br> with delicious food with fast delivery.</p>
+
+            <div class="socialMedia flex gap3">
+                <a href="#" class="tags">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" class="tags">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" class="tags">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" class="tags">
+                    <i class="fa-brands fa-google-plus-g"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="ourMenu">
+            <h1>Our Menu</h1>
+            <p>Special</p>
+            <p>Popular</p>
+            <p>Categories</p>
+        </div>
+
+        <div class="company">
+            <h1>Comapny</h1>
+            <p>Why foodie</p>
+            <p>Partner with us</p>
+            <p>About Us</p>
+            <p>FAQ`s</p>
+        </div>
+
+        <div class="section">
+            <h1>Section</h1>
+            <p>Account</p>
+            <p>Support Center</p>
+            <p>Feedback</p>
+            <p>Contacts</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
